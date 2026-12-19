@@ -1,0 +1,10 @@
+mode,noise_std,uncoded_ber,coded_ber,uncoded_crc,coded_crc,recovered_message
+simulation,0.0,0.0,0.0,PASS,PASS,"{""message_type"": ""CAM"", ""station_id"": ""pluto_tx_1"", ""test_id"": ""pluto_rf_loopback"", ""timestamp"": 1794988789.5851588, ""latitude"": 15.3647, ""longitude"": 75.124, ""speed_mps"": 13.8}"
+simulation,0.1,0.0,0.0,PASS,PASS,"{""message_type"": ""CAM"", ""station_id"": ""pluto_tx_1"", ""test_id"": ""pluto_rf_loopback"", ""timestamp"": 1794988789.5851588, ""latitude"": 15.3647, ""longitude"": 75.124, ""speed_mps"": 13.8}"
+simulation,0.2,0.0,0.0,PASS,PASS,"{""message_type"": ""CAM"", ""station_id"": ""pluto_tx_1"", ""test_id"": ""pluto_rf_loopback"", ""timestamp"": 1794988789.5851588, ""latitude"": 15.3647, ""longitude"": 75.124, ""speed_mps"": 13.8}"
+simulation,0.3,0.0,0.0,PASS,PASS,"{""message_type"": ""CAM"", ""station_id"": ""pluto_tx_1"", ""test_id"": ""pluto_rf_loopback"", ""timestamp"": 1794988789.5851588, ""latitude"": 15.3647, ""longitude"": 75.124, ""speed_mps"": 13.8}"
+simulation,0.4,0.00818452,0.0,FAIL,PASS,"{""message_type"": ""CAM"", ""station_id"": ""pluto_tx_1"", ""test_id"": ""pluto_rf_loopback"", ""timestamp"": 1794988789.5851588, ""latitude"": 15.3647, ""longitude"": 75.124, ""speed_mps"": 13.8}"
+simulation,0.5,0.01785714,0.0014881,FAIL,FAIL,
+simulation,0.6,0.03199405,0.00520833,FAIL,FAIL,
+simulation,0.8,0.09747024,0.02827381,FAIL,FAIL,
+simulation,1.0,0.14955357,0.08110119,FAIL,FAIL,

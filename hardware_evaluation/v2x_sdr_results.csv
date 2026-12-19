@@ -1,0 +1,3 @@
+mode,encoding,tx_uri,rx_uri,bits_transmitted,ber,crc_valid,recovered_message
+hardware_rf_libiio,Uncoded,usb:1.5.5,usb:1.6.5,1304,0.50230061,FAIL,
+hardware_rf_libiio,3x Repetition,usb:1.5.5,usb:1.6.5,3912,0.51226994,FAIL,

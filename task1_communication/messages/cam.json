@@ -1,0 +1,10 @@
+{
+    "message_type": "CAM",
+    "station_id": "Aditya's car",
+    "timestamp": 1790849364.1778858,
+    "latitude": 15.3647,
+    "longitude": 75.124,
+    "speed_mps": 13.8,
+    "heading_deg": 90.0,
+    "vehicle_type": "passenger_car"
+}

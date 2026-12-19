@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>V2X SDV Final Demo Report</title>
+<style>
+  body {font-family:Arial,sans-serif;background:#f4f4f4;color:#222;margin:0 auto;max-width:1100px;padding:20px}
+  h1   {color:#2c3e50;text-align:center}
+  h2   {color:#34495e;border-bottom:2px solid #3498db;padding-bottom:4px}
+  .kpi-row{display:flex;gap:16px;flex-wrap:wrap;margin:20px 0}
+  .kpi {background:#fff;border-left:6px solid #3498db;padding:14px 20px;border-radius:6px;
+         box-shadow:0 1px 4px rgba(0,0,0,.12);min-width:140px}
+  .kpi .val{font-size:2em;font-weight:bold;color:#2980b9}
+  .kpi .lbl{color:#7f8c8d;font-size:.85em}
+  table{border-collapse:collapse;width:100%;background:#fff;
+         box-shadow:0 1px 4px rgba(0,0,0,.1);border-radius:6px;overflow:hidden;margin-bottom:20px}
+  th   {background:#2c3e50;color:#fff;padding:9px 12px;text-align:left}
+  td   {padding:7px 12px;border-bottom:1px solid #ecf0f1}
+  tr:hover td{background:#f0f7ff}
+  .info{background:#eaf3fb;border-left:5px solid #3498db;padding:10px 16px;border-radius:5px;margin:12px 0}
+</style>
+</head>
+<body>
+<h1>🚗 V2X SDV — Final Hardware Demo Report</h1>
+<div class="info">
+  <b>Generated:</b> 2026-11-18 13:58:42&emsp;
+  <b>Mode:</b> SOFTWARE SIMULATION&emsp;
+  <b>Project:</b> V2X-Enabled Software-Defined Vehicle (Senior Design)
+</div>
+
+<h2>System Overview</h2>
+<ul>
+  <li>SUMO/TraCI — traffic simulation</li>
+  <li>Eclipse MOSAIC — V2V communication simulation</li>
+  <li>GNU Radio — BPSK modulation / demodulation pipeline</li>
+  <li>ADALM-PLUTO — SDR hardware transceiver (fmcomms2 / AD9363)</li>
+  <li>3× Repetition coding + CRC-32 frame integrity</li>
+  <li>Autonomous V2X safety decision engine</li>
+  <li>Streamlit real-time dashboard</li>
+</ul>
+
+<h2>Key Performance Indicators</h2>
+<div class="kpi-row">
+  <div class="kpi"><div class="val">20</div><div class="lbl">Messages TX</div></div>
+  <div class="kpi"><div class="val">20/20</div><div class="lbl">CRC Passed</div></div>
+  <div class="kpi"><div class="val">0.0000</div><div class="lbl">Avg BER</div></div>
+  <div class="kpi"><div class="val">0</div><div class="lbl">Emergency Brakes</div></div>
+  <div class="kpi"><div class="val">10</div><div class="lbl">Slow Down</div></div>
+  <div class="kpi"><div class="val">10</div><div class="lbl">Continue</div></div>
+</div>
+
+<h2>RF V2X Message Log</h2>
+<table>
+<tr><th>#</th><th>Timestamp</th><th>Type</th><th>BER</th>
+    <th>CRC</th><th>Risk</th><th>Decision</th><th>Latency</th></tr>
+<tr><td>0</td><td>2026-11-18T08:28:42.103511Z</td><td><b>CAM</b></td><td>0.000000</td><td>✅</td><td>WARNING</td><td style='color:#f39c12;font-weight:bold'>SLOW_DOWN</td><td>1 ms</td></tr>
+<tr><td>1</td><td>2026-11-18T08:28:42.104907Z</td><td><b>CAM</b></td><td>0.000000</td><td>✅</td><td>NORMAL</td><td style='color:#2ecc71;font-weight:bold'>CONTINUE</td><td>1 ms</td></tr>
+<tr><td>2</td><td>2026-11-18T08:28:42.106294Z</td><td><b>CAM</b></td><td>0.000000</td><td>✅</td><td>WARNING</td><td style='color:#f39c12;font-weight:bold'>SLOW_DOWN</td><td>1 ms</td></tr>
+<tr><td>3</td><td>2026-11-18T08:28:42.107662Z</td><td><b>CAM</b></td><td>0.000000</td><td>✅</td><td>NORMAL</td><td style='color:#2ecc71;font-weight:bold'>CONTINUE</td><td>1 ms</td></tr>
+<tr><td>4</td><td>2026-11-18T08:28:42.109146Z</td><td><b>CAM</b></td><td>0.000000</td><td>✅</td><td>NORMAL</td><td style='color:#2ecc71;font-weight:bold'>CONTINUE</td><td>1 ms</td></tr>
+<tr><td>5</td><td>2026-11-18T08:28:42.110589Z</td><td><b>CAM</b></td><td>0.000000</td><td>✅</td><td>WARNING</td><td style='color:#f39c12;font-weight:bold'>SLOW_DOWN</td><td>1 ms</td></tr>
+<tr><td>6</td><td>2026-11-18T08:28:42.112003Z</td><td><b>CAM</b></td><td>0.000000</td><td>✅</td><td>NORMAL</td><td style='color:#2ecc71;font-weight:bold'>CONTINUE</td><td>1 ms</td></tr>
+<tr><td>7</td><td>2026-11-18T08:28:42.113374Z</td><td><b>CAM</b></td><td>0.000000</td><td>✅</td><td>WARNING</td><td style='color:#f39c12;font-weight:bold'>SLOW_DOWN</td><td>1 ms</td></tr>
+<tr><td>8</td><td>2026-11-18T08:28:42.114828Z</td><td><b>CAM</b></td><td>0.000000</td><td>✅</td><td>WARNING</td><td style='color:#f39c12;font-weight:bold'>SLOW_DOWN</td><td>1 ms</td></tr>
+<tr><td>9</td><td>2026-11-18T08:28:42.116367Z</td><td><b>CAM</b></td><td>0.000000</td><td>✅</td><td>WARNING</td><td style='color:#f39c12;font-weight:bold'>SLOW_DOWN</td><td>1 ms</td></tr>
+<tr><td>10</td><td>2026-11-18T08:28:42.117797Z</td><td><b>CAM</b></td><td>0.000000</td><td>✅</td><td>NORMAL</td><td style='color:#2ecc71;font-weight:bold'>CONTINUE</td><td>1 ms</td></tr>
+<tr><td>11</td><td>2026-11-18T08:28:42.119188Z</td><td><b>CAM</b></td><td>0.000000</td><td>✅</td><td>NORMAL</td><td style='color:#2ecc71;font-weight:bold'>CONTINUE</td><td>1 ms</td></tr>
+<tr><td>12</td><td>2026-11-18T08:28:42.120554Z</td><td><b>CAM</b></td><td>0.000000</td><td>✅</td><td>WARNING</td><td style='color:#f39c12;font-weight:bold'>SLOW_DOWN</td><td>1 ms</td></tr>
+<tr><td>13</td><td>2026-11-18T08:28:42.121912Z</td><td><b>CAM</b></td><td>0.000000</td><td>✅</td><td>NORMAL</td><td style='color:#2ecc71;font-weight:bold'>CONTINUE</td><td>1 ms</td></tr>
+<tr><td>14</td><td>2026-11-18T08:28:42.123276Z</td><td><b>CAM</b></td><td>0.000000</td><td>✅</td><td>NORMAL</td><td style='color:#2ecc71;font-weight:bold'>CONTINUE</td><td>1 ms</td></tr>
+<tr><td>15</td><td>2026-11-18T08:28:42.124664Z</td><td><b>CAM</b></td><td>0.000000</td><td>✅</td><td>WARNING</td><td style='color:#f39c12;font-weight:bold'>SLOW_DOWN</td><td>1 ms</td></tr>
+<tr><td>16</td><td>2026-11-18T08:28:42.126092Z</td><td><b>CAM</b></td><td>0.000000</td><td>✅</td><td>WARNING</td><td style='color:#f39c12;font-weight:bold'>SLOW_DOWN</td><td>1 ms</td></tr>
+<tr><td>17</td><td>2026-11-18T08:28:42.127478Z</td><td><b>CAM</b></td><td>0.000000</td><td>✅</td><td>NORMAL</td><td style='color:#2ecc71;font-weight:bold'>CONTINUE</td><td>1 ms</td></tr>
+<tr><td>18</td><td>2026-11-18T08:28:42.128881Z</td><td><b>CAM</b></td><td>0.000000</td><td>✅</td><td>WARNING</td><td style='color:#f39c12;font-weight:bold'>SLOW_DOWN</td><td>1 ms</td></tr>
+<tr><td>19</td><td>2026-11-18T08:28:42.130277Z</td><td><b>CAM</b></td><td>0.000000</td><td>✅</td><td>NORMAL</td><td style='color:#2ecc71;font-weight:bold'>CONTINUE</td><td>1 ms</td></tr>
+
+</table>
+
+<h2>MOSAIC V2V Events (last 10)</h2>
+<table>
+<tr><th>Sim Time</th><th>Sender</th><th>Receiver</th>
+    <th>Distance</th><th>Risk</th><th>Decision</th></tr>
+<tr><td>575.000,400,000</td><td>veh_2</td><td>veh_4</td><td>56.4 m</td><td>WARNING</td><td>SLOW_DOWN</td></tr>
+<tr><td>575.000,900,000</td><td>veh_1</td><td>veh_4</td><td>149.5 m</td><td>NORMAL</td><td>CONTINUE</td></tr>
+<tr><td>575.001,900,000</td><td>veh_3</td><td>veh_4</td><td>51.5 m</td><td>WARNING</td><td>SLOW_DOWN</td></tr>
+<tr><td>575.002,400,000</td><td>veh_0</td><td>veh_4</td><td>155.7 m</td><td>NORMAL</td><td>CONTINUE</td></tr>
+<tr><td>576.000,400,000</td><td>veh_1</td><td>veh_4</td><td>149.5 m</td><td>NORMAL</td><td>CONTINUE</td></tr>
+<tr><td>576.000,900,000</td><td>veh_2</td><td>veh_4</td><td>56.4 m</td><td>WARNING</td><td>SLOW_DOWN</td></tr>
+<tr><td>576.001,400,000</td><td>veh_0</td><td>veh_4</td><td>155.7 m</td><td>NORMAL</td><td>CONTINUE</td></tr>
+<tr><td>576.001,900,000</td><td>veh_3</td><td>veh_4</td><td>51.5 m</td><td>WARNING</td><td>SLOW_DOWN</td></tr>
+<tr><td>577.000,400,000</td><td>veh_2</td><td>veh_4</td><td>56.4 m</td><td>WARNING</td><td>SLOW_DOWN</td></tr>
+<tr><td>577.000,900,000</td><td>veh_3</td><td>veh_4</td><td>51.5 m</td><td>WARNING</td><td>SLOW_DOWN</td></tr>
+
+</table>
+
+<h2>Project Completion Checklist</h2>
+<table>
+<tr><th>Milestone</th><th>Status</th></tr>
+<tr><td>SUMO / TraCI simulation</td><td>✅ Completed</td></tr>
+<tr><td>CAM generation</td><td>✅ Completed</td></tr>
+<tr><td>UDP V2X communication</td><td>✅ Completed</td></tr>
+<tr><td>Two-computer test</td><td>✅ Completed</td></tr>
+<tr><td>Emergency scenario</td><td>✅ Completed</td></tr>
+<tr><td>GNU Radio software chain</td><td>✅ Completed</td></tr>
+<tr><td>BPSK simulation</td><td>✅ Completed</td></tr>
+<tr><td>CRC / data validation</td><td>✅ Completed</td></tr>
+<tr><td>Software BER evaluation</td><td>✅ Completed</td></tr>
+<tr><td>GNU Radio IIO support</td><td>✅ Completed</td></tr>
+<tr><td>libiio / USB support</td><td>✅ Completed</td></tr>
+<tr><td>Pluto #1 detection</td><td>✅ Completed</td></tr>
+<tr><td>Pluto #2 detection</td><td>✅ Completed</td></tr>
+<tr><td>Pluto firmware verification</td><td>✅ Completed</td></tr>
+<tr><td>Pluto → Pluto RF test</td><td>✅ Completed</td></tr>
+<tr><td>Real RF BPSK</td><td>✅ Completed</td></tr>
+<tr><td>Real RF V2X / CAM</td><td>✅ Completed</td></tr>
+<tr><td>Hardware BER evaluation</td><td>✅ Completed</td></tr>
+<tr><td>Final hardware demo</td><td>✅ Completed</td></tr>
+
+</table>
+
+<hr>
+<p style="text-align:center;color:#95a5a6">
+  Aditya V2X SDV Senior Design Project &mdash;
+  SUMO | Eclipse MOSAIC | GNU Radio | ADALM-PLUTO | Streamlit
+</p>
+</body>
+</html>

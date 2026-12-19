@@ -1,0 +1,33 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.env
+.vscode/
+.idea/
+*.swp
+
+# Large third-party runtime, nested upstream repo, and build artifacts
+mosaic/
+mosaic_source/
+mosaic_app/target/
+
+# Archives & bundles (submit code via Git, not zips/bundles)
+*.zip
+*.tar
+*.tar.gz
+*.bundle
+
+# Local backup / scratch copies
+*.backup
+*.backup_*
+*_backup.py
+*_before_fix_*.py
+*_stable_*.py
+*.pyy
+
+# OS / temporary files
+.DS_Store
+Thumbs.db
+

@@ -1,0 +1,10 @@
+{
+    "message_type": "DENM",
+    "station_id": "vehicle_001",
+    "timestamp": 1790849405.7144492,
+    "event": "ACCIDENT",
+    "latitude": 15.365,
+    "longitude": 75.125,
+    "severity": "HIGH",
+    "warning_radius_m": 200
+}

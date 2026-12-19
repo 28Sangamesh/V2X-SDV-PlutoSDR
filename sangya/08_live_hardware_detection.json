@@ -1,0 +1,14 @@
+{
+  "libiio_version": "Library version: 0.23 (git tag: v0.23)\nCompiled with backends: local xml ip usb\nUnknown argument '?'\nUnable to create Local IIO context : No such file or directory (2)\niio_info: unrecognized option '--version'",
+  "usb:1.5.5": {
+    "status": "NOT_FOUND",
+    "error": "Unable to create IIO context usb:1.5.5: No such device (19)"
+  },
+  "usb:1.6.5": {
+    "status": "NOT_FOUND",
+    "error": "Unable to create IIO context usb:1.6.5: No such device (19)"
+  },
+  "all_usb_devices": "Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub\nBus 001 Device 003: ID 0461:4141 Primax Electronics, Ltd HP 320M USB Optical Mouse\nBus 001 Device 004: ID 0bda:b00c Realtek Semiconductor Corp. Bluetooth Radio\nBus 001 Device 002: ID 0461:554a Primax Electronics, Ltd HP 125 Wired Keyboard\nBus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub",
+  "scan_timestamp": "2026-11-18T15:36:43.656355",
+  "host": "student-HP-Pro-Tower-280-G9-PCI-Desktop-PC"
+}

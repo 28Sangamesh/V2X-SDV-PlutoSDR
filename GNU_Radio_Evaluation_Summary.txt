@@ -1,0 +1,50 @@
+GNU RADIO V2X COMMUNICATION EVALUATION
+======================================
+
+1. Test Scenario
+----------------
+Source: Eclipse MOSAIC V2V event log
+Receiver: veh_0
+Sender: veh_1
+Distance: 35.62 m
+Risk Level: CRITICAL
+Decision: EMERGENCY_BRAKE
+
+2. Message Preparation
+----------------------
+JSON payload size: 103 bytes
+CRC-32 protected frame size: 107 bytes
+Frame length: 856 bits
+Modulation: BPSK
+Channel impairment: Simulated Gaussian noise
+Error-control method: 3-bit repetition coding
+Validation: CRC-32 and JSON recovery
+
+3. Results
+----------
+Noise | Uncoded BER | Coded BER | Uncoded Validation | Coded Validation
+0.0   | 0.000000    | 0.000000  | PASS               | PASS
+0.2   | 0.000000    | 0.000000  | PASS               | PASS
+0.4   | 0.000000    | 0.000000  | PASS               | PASS
+0.6   | 0.016355    | 0.000000  | REJECT             | PASS
+0.8   | 0.043224    | 0.001168  | REJECT             | REJECT
+1.0   | 0.070093    | 0.017523  | REJECT             | REJECT
+
+4. Main Observation
+-------------------
+Three-bit repetition coding reduced the measured BER at the
+tested noise levels. At noise standard deviation 0.6, it
+recovered the frame without bit errors, and CRC/JSON validation
+passed. At higher noise levels, BER improved but frame validation
+still failed.
+
+5. Important Limitations
+------------------------
+- This was a software simulation using GNU Radio.
+- No physical SDR or RF transmission was used.
+- Gaussian noise was simulated; this was not a measured wireless
+  channel.
+- Repetition coding increases the transmitted bit count from
+  856 to 2568 bits, a threefold total.
+- Results describe these particular test runs and do not establish
+  real-world V2X communication performance.
